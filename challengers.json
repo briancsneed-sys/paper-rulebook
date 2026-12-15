@@ -1,0 +1,26 @@
+[
+ {
+  "name": "no_market_filter",
+  "cfg": {
+   "filter": false
+  },
+  "why": "buys even when QQQ is under its 200-day",
+  "added": "2026-12-15"
+ },
+ {
+  "name": "wider_stop_40",
+  "cfg": {
+   "stop": 0.4
+  },
+  "why": "40% trailing stop instead of 30%",
+  "added": "2026-12-15"
+ },
+ {
+  "name": "8_slots",
+  "cfg": {
+   "slots": 8
+  },
+  "why": "8 positions instead of 12",
+  "added": "2026-12-15"
+ }
+]
