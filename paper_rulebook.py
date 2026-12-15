@@ -70,13 +70,18 @@ def live():
     sp=os.path.join(D,"paper_state.json")
     if os.path.exists(sp): st=json.load(open(sp))
     else: st=new_state(px.index[-1],px["QQQ"].iloc[-1])
-    if st["last_run"]==str(px.index[-1].date()): print("already ran for",st["last_run"]); return
+    again=st["last_run"]==str(px.index[-1].date())
     log=[]; info=step(px,st,log)
     json.dump(st,open(sp,"w"),indent=1)
     if log:
         lp=os.path.join(D,"trades.csv"); pd.DataFrame(log).to_csv(lp,mode="a",header=not os.path.exists(lp),index=False)
-    ep=os.path.join(D,"equity.csv"); pd.DataFrame([{"date":str(info["date"].date()),"equity":round(info["equity"],2),"qqq_px":round(info["qqq"],2)}]).to_csv(ep,mode="a",header=not os.path.exists(ep),index=False)
+    ep=os.path.join(D,"equity.csv")
+    if not again: pd.DataFrame([{"date":str(info["date"].date()),"equity":round(info["equity"],2),"qqq_px":round(info["qqq"],2)}]).to_csv(ep,mode="a",header=not os.path.exists(ep),index=False)
     open(os.path.join(D,"REPORT.md"),"w").write(report(st,info,log)); print(report(st,info,log))
+    eqh=pd.read_csv(ep) if os.path.exists(ep) else pd.DataFrame(columns=["date","equity","qqq_px"])
+    json.dump({"date":str(info["date"].date()),"equity":round(info["equity"],2),"pct":round((info["equity"]/CASH0-1)*100,2),"qqq_pct":round((info["qqq"]/st["qqq_start"]-1)*100,2),"mkt_ok":info["mkt_ok"],"cash":round(st["cash"],2),
+      "positions":[{"t":t,"pct":round((float(info["last"][t])/p["entry"]-1)*100,1),"since":p["entry_date"]} for t,p in st["positions"].items()],"watch":info["watch"],"acts":info["acts"],
+      "hist":[round((v/CASH0-1)*100,2) for v in eqh["equity"].tail(60)],"qhist":[round((q/st["qqq_start"]-1)*100,2) for q in eqh["qqq_px"].tail(60)]},open(os.path.join(D,"widget.json"),"w"))
 def replay(a,b):
     px,_=load_all("max"); px=px.dropna(subset=["QQQ"]); days=px.index[(px.index>=a)&(px.index<=b)]
     st=new_state(days[0],px.loc[days[0],"QQQ"]); log=[]; eqs=[]
