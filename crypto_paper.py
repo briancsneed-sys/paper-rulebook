@@ -50,6 +50,13 @@ def live():
         lp=os.path.join(D,"crypto_trades.csv"); pd.DataFrame(log).to_csv(lp,mode="a",header=not os.path.exists(lp),index=False)
     ep=os.path.join(D,"crypto_equity.csv")
     if eq: pd.DataFrame([{"date":str(x[0].date()),"equity":round(x[1],2)} for x in eq]).to_csv(ep,mode="a",header=not os.path.exists(ep),index=False)
+    he=pd.read_csv(ep) if os.path.exists(ep) else pd.DataFrame({"date":[],"equity":[]})
+    hd=he.tail(60); b0=st["start_px"]
+    hh=[round(float((0.5*sum(px.at[pd.Timestamp(x),c]/b0[c] for c in COINS)-1)*100),2) for x in hd["date"]] if b0 else []
+    wj={"date":str(d.date()),"equity":round(val,2),"pct":round((val/CASH0-1)*100,2),"hold_pct":round((hold/CASH0-1)*100,2),
+        "positions":[{"t":c.split("-")[0],"usd":round(st["units"][c]*p[c],2),"w":round(float(w.at[d,c])*100,1)} for c in COINS],
+        "hist":[round((v/CASH0-1)*100,2) for v in hd["equity"]],"hhist":hh}
+    json.dump(wj,open(os.path.join(D,"crypto_widget.json"),"w"))
     L=[f"# Paper crypto trend account - {d.date()}","",f"Paper equity ${val:,.0f} ({(val/CASH0-1)*100:+.1f}%) vs 50/50 BTC+ETH buy-and-hold ({(hold/CASH0-1)*100:+.1f}%) since {st['start']}","",
        "## Positions"]
     for c in COINS: L.append(f"- {c}: target weight {w.at[d,c]*100:.0f}% of account, holding ${st['units'][c]*p[c]:,.0f}")
