@@ -1,0 +1,325 @@
+{
+ "S2A_SPY_0.0003": {
+  "train": {
+   "CAGR": 11.2,
+   "Sharpe": 0.8,
+   "MaxDD": -26.1
+  },
+  "test": {
+   "CAGR": 9.9,
+   "Sharpe": 0.84,
+   "MaxDD": -20.5
+  },
+  "all": {
+   "CAGR": 10.6,
+   "Sharpe": 0.81,
+   "MaxDD": -26.1
+  }
+ },
+ "S2B_SPY_0.0003": {
+  "train": {
+   "CAGR": 9.9,
+   "Sharpe": 0.72,
+   "MaxDD": -27.2
+  },
+  "test": {
+   "CAGR": 6.8,
+   "Sharpe": 0.61,
+   "MaxDD": -22.2
+  },
+  "all": {
+   "CAGR": 8.4,
+   "Sharpe": 0.67,
+   "MaxDD": -27.2
+  }
+ },
+ "S2A_SPY_0.001": {
+  "train": {
+   "CAGR": 6.7,
+   "Sharpe": 0.52,
+   "MaxDD": -26.2
+  },
+  "test": {
+   "CAGR": 5.8,
+   "Sharpe": 0.53,
+   "MaxDD": -23.2
+  },
+  "all": {
+   "CAGR": 6.2,
+   "Sharpe": 0.52,
+   "MaxDD": -26.2
+  }
+ },
+ "S2B_SPY_0.001": {
+  "train": {
+   "CAGR": 5.4,
+   "Sharpe": 0.43,
+   "MaxDD": -27.3
+  },
+  "test": {
+   "CAGR": 2.8,
+   "Sharpe": 0.29,
+   "MaxDD": -27.0
+  },
+  "all": {
+   "CAGR": 4.1,
+   "Sharpe": 0.37,
+   "MaxDD": -27.3
+  }
+ },
+ "BH_SPY": {
+  "train": {
+   "CAGR": 6.6,
+   "Sharpe": 0.42,
+   "MaxDD": -55.2
+  },
+  "test": {
+   "CAGR": 12.5,
+   "Sharpe": 0.76,
+   "MaxDD": -33.7
+  },
+  "all": {
+   "CAGR": 9.4,
+   "Sharpe": 0.57,
+   "MaxDD": -55.2
+  }
+ },
+ "S2A_QQQ_0.0003": {
+  "train": {
+   "CAGR": 12.0,
+   "Sharpe": 0.75,
+   "MaxDD": -36.1
+  },
+  "test": {
+   "CAGR": 16.0,
+   "Sharpe": 1.04,
+   "MaxDD": -15.6
+  },
+  "all": {
+   "CAGR": 13.9,
+   "Sharpe": 0.88,
+   "MaxDD": -36.1
+  }
+ },
+ "S2B_QQQ_0.0003": {
+  "train": {
+   "CAGR": 9.6,
+   "Sharpe": 0.62,
+   "MaxDD": -30.3
+  },
+  "test": {
+   "CAGR": 12.0,
+   "Sharpe": 0.82,
+   "MaxDD": -17.2
+  },
+  "all": {
+   "CAGR": 10.7,
+   "Sharpe": 0.71,
+   "MaxDD": -30.3
+  }
+ },
+ "S2A_QQQ_0.001": {
+  "train": {
+   "CAGR": 7.6,
+   "Sharpe": 0.52,
+   "MaxDD": -36.6
+  },
+  "test": {
+   "CAGR": 11.4,
+   "Sharpe": 0.79,
+   "MaxDD": -16.6
+  },
+  "all": {
+   "CAGR": 9.4,
+   "Sharpe": 0.64,
+   "MaxDD": -36.6
+  }
+ },
+ "S2B_QQQ_0.001": {
+  "train": {
+   "CAGR": 5.3,
+   "Sharpe": 0.39,
+   "MaxDD": -30.9
+  },
+  "test": {
+   "CAGR": 7.5,
+   "Sharpe": 0.55,
+   "MaxDD": -20.9
+  },
+  "all": {
+   "CAGR": 6.3,
+   "Sharpe": 0.46,
+   "MaxDD": -30.9
+  }
+ },
+ "BH_QQQ": {
+  "train": {
+   "CAGR": 8.3,
+   "Sharpe": 0.46,
+   "MaxDD": -53.4
+  },
+  "test": {
+   "CAGR": 17.3,
+   "Sharpe": 0.83,
+   "MaxDD": -35.1
+  },
+  "all": {
+   "CAGR": 12.5,
+   "Sharpe": 0.63,
+   "MaxDD": -53.4
+  }
+ },
+ "S1_0.001": {
+  "train": {
+   "CAGR": 25.1,
+   "Sharpe": 0.73,
+   "MaxDD": -63.4
+  },
+  "test": {
+   "CAGR": 3.5,
+   "Sharpe": 0.27,
+   "MaxDD": -67.1
+  },
+  "all": {
+   "CAGR": 13.8,
+   "Sharpe": 0.53,
+   "MaxDD": -67.1
+  }
+ },
+ "S1_0.002": {
+  "train": {
+   "CAGR": 12.8,
+   "Sharpe": 0.48,
+   "MaxDD": -73.1
+  },
+  "test": {
+   "CAGR": -6.7,
+   "Sharpe": -0.04,
+   "MaxDD": -80.5
+  },
+  "all": {
+   "CAGR": 2.6,
+   "Sharpe": 0.25,
+   "MaxDD": -82.1
+  }
+ },
+ "S1_gross": {
+  "train": {
+   "CAGR": 38.8,
+   "Sharpe": 0.98,
+   "MaxDD": -51.0
+  },
+  "test": {
+   "CAGR": 14.9,
+   "Sharpe": 0.59,
+   "MaxDD": -63.0
+  },
+  "all": {
+   "CAGR": 26.3,
+   "Sharpe": 0.8,
+   "MaxDD": -63.0
+  }
+ },
+ "S1_spy": {
+  "train": {
+   "CAGR": 8.8,
+   "Sharpe": 0.57,
+   "MaxDD": -55.2
+  },
+  "test": {
+   "CAGR": 12.7,
+   "Sharpe": 0.8,
+   "MaxDD": -31.8
+  },
+  "all": {
+   "CAGR": 10.8,
+   "Sharpe": 0.68,
+   "MaxDD": -55.2
+  }
+ },
+ "S1_ew": {
+  "train": {
+   "CAGR": 14.2,
+   "Sharpe": 0.76,
+   "MaxDD": -57.2
+  },
+  "test": {
+   "CAGR": 11.5,
+   "Sharpe": 0.71,
+   "MaxDD": -37.9
+  },
+  "all": {
+   "CAGR": 12.9,
+   "Sharpe": 0.74,
+   "MaxDD": -57.2
+  }
+ },
+ "S3_0.003": {
+  "train": {
+   "CAGR": 78.9,
+   "Sharpe": 1.09,
+   "MaxDD": -92.0
+  },
+  "test": {
+   "CAGR": -4.1,
+   "Sharpe": 0.29,
+   "MaxDD": -74.5
+  },
+  "all": {
+   "CAGR": 26.7,
+   "Sharpe": 0.7,
+   "MaxDD": -92.0
+  }
+ },
+ "S3_0.005": {
+  "train": {
+   "CAGR": 68.6,
+   "Sharpe": 1.03,
+   "MaxDD": -92.4
+  },
+  "test": {
+   "CAGR": -10.7,
+   "Sharpe": 0.19,
+   "MaxDD": -77.4
+  },
+  "all": {
+   "CAGR": 18.6,
+   "Sharpe": 0.62,
+   "MaxDD": -92.4
+  }
+ },
+ "S3_btc": {
+  "train": {
+   "CAGR": 34.5,
+   "Sharpe": 0.78,
+   "MaxDD": -81.5
+  },
+  "test": {
+   "CAGR": -1.5,
+   "Sharpe": 0.23,
+   "MaxDD": -66.9
+  },
+  "all": {
+   "CAGR": 13.2,
+   "Sharpe": 0.52,
+   "MaxDD": -81.5
+  }
+ },
+ "S3_ew": {
+  "train": {
+   "CAGR": 79.4,
+   "Sharpe": 1.11,
+   "MaxDD": -87.3
+  },
+  "test": {
+   "CAGR": -23.7,
+   "Sharpe": -0.03,
+   "MaxDD": -79.6
+  },
+  "all": {
+   "CAGR": 11.8,
+   "Sharpe": 0.55,
+   "MaxDD": -87.3
+  }
+ }
+}

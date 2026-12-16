@@ -1,0 +1,28 @@
+name: ibs-paper
+on:
+  schedule:
+    - cron: "0 19 * * 1-5"    # starts early; the script waits until 3:44 PM New York time
+    - cron: "40 19 * * 1-5"   # backup start in case the first is delayed (no-op if already ran)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: { group: ibs-paper, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python ibs_paper.py
+        env:
+          ALPACA_KEY_ID: ${{ secrets.ALPACA_KEY_ID }}
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+      - name: save results
+        run: |
+          git config user.name "paper-bot"
+          git config user.email "paper-bot@users.noreply.github.com"
+          git pull --rebase -q || true
+          git add -A
+          git diff --cached --quiet || (git commit -m "ibs paper run" && git push)
