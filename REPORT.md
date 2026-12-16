@@ -1,6 +1,6 @@
-# Paper rulebook - 2026-12-15
+# Paper rulebook - 2026-12-16
 
-Paper equity $10,000 (+0.0%) vs QQQ -0.5% since 2026-12-15
+Paper equity $10,000 (+0.0%) vs QQQ +0.1% since 2026-12-15
 Market filter (QQQ above 200-day): OFF, no new buys
 
 Actions today: none
@@ -18,6 +18,6 @@ no closed trades yet
 - wider_stop_40: +0.0% (0 trades, 0 open) - 40% trailing stop instead of 30%
 - 8_slots: +0.0% (0 trades, 0 open) - 8 positions instead of 12
 
-Next buy candidates if a slot opens (Fridays only): ZS, CRWD, NET, SHOP, PLTR
+Next buy candidates if a slot opens (Fridays only): ZS, SHOP, CRWD, NET, PLTR
 
 Paper only. General information, not investment advice.
