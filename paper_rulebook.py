@@ -59,7 +59,9 @@ def step(px, st, log, cfg=BASE):
 
 def shadow(px, start, cfg):
     """Stateless challenger: what the account would be if it had started on the same day with these rules."""
-    days=px.index[px.index>=pd.Timestamp(start)]; st=new_state(days[0],px.loc[days[0],"QQQ"]); log=[]; info=None
+    days=px.index[px.index>=pd.Timestamp(start)]
+    if len(days)==0: return CASH0,0,0
+    st=new_state(days[0],px.loc[days[0],"QQQ"]); log=[]; info=None
     for d in days: info=step(px.loc[:d],st,log,cfg)
     return info["equity"], len(log), len(st["positions"])
 def challengers(px, start):
@@ -103,6 +105,7 @@ def live():
     sp=os.path.join(D,"paper_state.json")
     if os.path.exists(sp): st=json.load(open(sp))
     else: st=new_state(px.index[-1],px["QQQ"].iloc[-1])
+    if px.index[-1]<pd.Timestamp(st["start"]): print("Latest price bar",px.index[-1].date(),"is older than the start",st["start"],"- data lag, skipping this run."); return
     again=st["last_run"]==str(px.index[-1].date())
     log=[]; info=step(px,st,log)
     hs=health(info,miss,pd.Timestamp.today().normalize()); ch=challengers(px,st["start"])
