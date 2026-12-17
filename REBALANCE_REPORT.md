@@ -9,6 +9,6 @@ Worst drop from peak so far: 0.0% | Rebalances so far: 0 | BTC share now: 20.0% 
 - BTC-USD: $1,999
 - cash: $-0
 
-Trades today: BUY QQQ $7,996, BUY BTC-USD $1,999
+Trades today: none
 
 Prices are closes, no dividends. Paper only. General information, not investment advice.
