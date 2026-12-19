@@ -1,6 +1,6 @@
-# Paper rulebook - 2026-12-16
+# Paper rulebook - 2026-12-17
 
-Paper equity $10,000 (+0.0%) vs QQQ +0.9% since 2026-12-15
+Paper equity $10,000 (+0.0%) vs QQQ +5.3% since 2026-12-15
 Market filter (QQQ above 200-day): OFF, no new buys
 
 Actions today: none
