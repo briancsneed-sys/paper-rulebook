@@ -1,0 +1,38 @@
+{
+ "80/20 QQQ/BTC (live rules)": {
+  "CAGR": 27.9,
+  "MaxDD": -44.7,
+  "Sharpe": 1.04,
+  "Worst": "-40% (2022)",
+  "Best": "144% (2017)",
+  "Underwater_yrs": 2.2,
+  "Growth_of_10k": 203193
+ },
+ "QQQ buy & hold": {
+  "CAGR": 17.8,
+  "MaxDD": -35.1,
+  "Sharpe": 0.76,
+  "Worst": "-33% (2022)",
+  "Best": "55% (2023)",
+  "Underwater_yrs": 2.0,
+  "Growth_of_10k": 74284
+ },
+ "BTC buy & hold": {
+  "CAGR": 45.6,
+  "MaxDD": -83.0,
+  "Sharpe": 0.87,
+  "Worst": "-74% (2018)",
+  "Best": "1425% (2017)",
+  "Underwater_yrs": 2.9,
+  "Growth_of_10k": 988530
+ },
+ "rebalances": 49,
+ "2014-2019": {
+  "8020": 33.4,
+  "QQQ": 16.6
+ },
+ "2020-now": {
+  "8020": 23.9,
+  "QQQ": 18.7
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "2001-01-31": {
+  "QQQ buy & hold": {
+   "CAGR": 10.3,
+   "MaxDD": -69.2,
+   "Sharpe": 0.45,
+   "Worst": "-42% (2008)",
+   "Best": "55% (2023)",
+   "Underwater_yrs": 11.0,
+   "Growth_of_10k": 124589
+  },
+  "QLD + 200d filter": {
+   "CAGR": 14.4,
+   "MaxDD": -46.4,
+   "Sharpe": 0.53,
+   "Worst": "-35% (2022)",
+   "Best": "70% (2013)",
+   "Underwater_yrs": 3.7,
+   "Growth_of_10k": 323225,
+   "t_vs_QQQ": 1.25,
+   "excess_pa": 5.4,
+   "tracking_err": 22.0
+  },
+  "TQQQ + 200d filter": {
+   "CAGR": 17.6,
+   "MaxDD": -61.5,
+   "Sharpe": 0.55,
+   "Worst": "-49% (2022)",
+   "Best": "118% (2013)",
+   "Underwater_yrs": 3.8,
+   "Growth_of_10k": 661625,
+   "t_vs_QQQ": 2.04,
+   "excess_pa": 13.4,
+   "tracking_err": 33.5
+  },
+  "TQQQ buy & hold (sim)": {
+   "CAGR": 5.9,
+   "MaxDD": -99.6,
+   "Sharpe": 0.42,
+   "Worst": "-90% (2001)",
+   "Best": "200% (2023)",
+   "Underwater_yrs": 19.0,
+   "Growth_of_10k": 43614,
+   "t_vs_QQQ": 1.86,
+   "excess_pa": 15.8,
+   "tracking_err": 43.2
+  },
+  "Momentum top 5, 6-month": {
+   "CAGR": 15.3,
+   "MaxDD": -70.5,
+   "Sharpe": 0.54,
+   "Worst": "-36% (2008)",
+   "Best": "136% (2026)",
+   "Underwater_yrs": 6.6,
+   "Growth_of_10k": 399249,
+   "t_vs_QQQ": 1.28,
+   "excess_pa": 6.6,
+   "tracking_err": 26.1
+  },
+  "Momentum top 5, 12-month": {
+   "CAGR": 13.7,
+   "MaxDD": -73.3,
+   "Sharpe": 0.49,
+   "Worst": "-64% (2008)",
+   "Best": "94% (2026)",
+   "Underwater_yrs": 7.6,
+   "Growth_of_10k": 274209,
+   "t_vs_QQQ": 1.03,
+   "excess_pa": 5.0,
+   "tracking_err": 25.0
+  },
+  "Momentum top 10, 6-month": {
+   "CAGR": 13.2,
+   "MaxDD": -67.2,
+   "Sharpe": 0.51,
+   "Worst": "-45% (2008)",
+   "Best": "66% (2003)",
+   "Underwater_yrs": 5.9,
+   "Growth_of_10k": 246852,
+   "t_vs_QQQ": 0.85,
+   "excess_pa": 3.5,
+   "tracking_err": 20.7
+  },
+  "Momentum top 10, 12-month": {
+   "CAGR": 12.8,
+   "MaxDD": -65.2,
+   "Sharpe": 0.49,
+   "Worst": "-52% (2008)",
+   "Best": "51% (2003)",
+   "Underwater_yrs": 6.8,
+   "Growth_of_10k": 225834,
+   "t_vs_QQQ": 0.8,
+   "excess_pa": 3.3,
+   "tracking_err": 21.3
+  }
+ },
+ "2014-09-17": {
+  "QQQ buy & hold": {
+   "CAGR": 17.8,
+   "MaxDD": -35.1,
+   "Sharpe": 0.76,
+   "Worst": "-33% (2022)",
+   "Best": "55% (2023)",
+   "Underwater_yrs": 2.0,
+   "Growth_of_10k": 74284
+  },
+  "QLD + 200d filter": {
+   "CAGR": 19.8,
+   "MaxDD": -46.4,
+   "Sharpe": 0.65,
+   "Worst": "-35% (2022)",
+   "Best": "70% (2017)",
+   "Underwater_yrs": 2.2,
+   "Growth_of_10k": 90730,
+   "t_vs_QQQ": 0.89,
+   "excess_pa": 4.9,
+   "tracking_err": 19.3
+  },
+  "TQQQ + 200d filter": {
+   "CAGR": 24.8,
+   "MaxDD": -61.5,
+   "Sharpe": 0.66,
+   "Worst": "-49% (2022)",
+   "Best": "118% (2017)",
+   "Underwater_yrs": 2.3,
+   "Growth_of_10k": 150455,
+   "t_vs_QQQ": 1.59,
+   "excess_pa": 15.4,
+   "tracking_err": 33.9
+  },
+  "TQQQ buy & hold (sim)": {
+   "CAGR": 32.7,
+   "MaxDD": -81.4,
+   "Sharpe": 0.73,
+   "Worst": "-79% (2022)",
+   "Best": "200% (2023)",
+   "Underwater_yrs": 2.6,
+   "Growth_of_10k": 320049,
+   "t_vs_QQQ": 2.39,
+   "excess_pa": 26.8,
+   "tracking_err": 39.5
+  },
+  "Momentum top 5, 6-month": {
+   "CAGR": 20.2,
+   "MaxDD": -47.3,
+   "Sharpe": 0.64,
+   "Worst": "-19% (2018)",
+   "Best": "136% (2026)",
+   "Underwater_yrs": 2.3,
+   "Growth_of_10k": 94134,
+   "t_vs_QQQ": 0.7,
+   "excess_pa": 5.7,
+   "tracking_err": 28.5
+  },
+  "Momentum top 5, 12-month": {
+   "CAGR": 16.3,
+   "MaxDD": -58.3,
+   "Sharpe": 0.53,
+   "Worst": "-44% (2018)",
+   "Best": "94% (2026)",
+   "Underwater_yrs": 4.2,
+   "Growth_of_10k": 62997,
+   "t_vs_QQQ": 0.36,
+   "excess_pa": 2.8,
+   "tracking_err": 26.4
+  },
+  "Momentum top 10, 6-month": {
+   "CAGR": 17.0,
+   "MaxDD": -42.0,
+   "Sharpe": 0.6,
+   "Worst": "-4% (2022)",
+   "Best": "61% (2026)",
+   "Underwater_yrs": 1.9,
+   "Growth_of_10k": 67693,
+   "t_vs_QQQ": 0.21,
+   "excess_pa": 1.3,
+   "tracking_err": 21.0
+  },
+  "Momentum top 10, 12-month": {
+   "CAGR": 17.0,
+   "MaxDD": -51.7,
+   "Sharpe": 0.58,
+   "Worst": "-23% (2018)",
+   "Best": "51% (2026)",
+   "Underwater_yrs": 1.9,
+   "Growth_of_10k": 67774,
+   "t_vs_QQQ": 0.31,
+   "excess_pa": 1.8,
+   "tracking_err": 21.0
+  },
+  "80/20 QQQ/BTC (live rules)": {
+   "CAGR": 27.9,
+   "MaxDD": -44.7,
+   "Sharpe": 1.04,
+   "Worst": "-40% (2022)",
+   "Best": "144% (2017)",
+   "Underwater_yrs": 2.2,
+   "Growth_of_10k": 203193,
+   "t_vs_QQQ": 2.4,
+   "excess_pa": 9.4,
+   "tracking_err": 13.8
+  }
+ }
+}
