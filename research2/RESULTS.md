@@ -48,4 +48,3 @@ Sharpe is excess return over T-bills. t-stat is on the monthly return difference
 - This round ran about 50 variations (windows, lookbacks, SMA lengths, timing, costs). Project total is now about 335. Only pre-chosen rules (200-day, top 5/10, 6/12-month) are in the headline tables.
 - None of these strategies clears t = 2 in the 2014+ window except TQQQ held and 80/20 BTC, and both are mostly "owned the asset that went up most", which is hindsight.
 - Taxes ignored. Both strategies realize short-term gains often; in a taxable account that can cost several points a year.
-- No dividends on the momentum benchmark gap (all series are dividend-adjusted, so this is consistent).
