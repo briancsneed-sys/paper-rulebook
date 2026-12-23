@@ -1,0 +1,18 @@
+{
+ "start": "2026-12-21",
+ "last": "2026-12-21",
+ "spy": 10000.0,
+ "acct": {
+  "2x": {
+   "equity": 10000.0,
+   "in_fund": false,
+   "windows": 0
+  },
+  "3x": {
+   "equity": 10000.0,
+   "in_fund": false,
+   "windows": 0
+  }
+ },
+ "open": null
+}

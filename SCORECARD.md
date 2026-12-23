@@ -27,6 +27,15 @@ Backtest: about 42% CAGR, worst drop about -51% since 2018 (a lucky stretch for 
 - Formal review 2027-03-15. No rule changes before then. Soft 12-month check 2027-12-15 against QQQ.
 - Challenger accounts (what-if changes) are for learning only; do not switch rules on one good quarter.
 
+## Red-Monday accounts (SPY, switching to 2x SSO or 3x UPRO from a red Monday's close to Wednesday's close) - started 2026-12-23
+Backtest with real fund prices (mid-2009 to 2026, dividends and switch costs included): 2x 17.3% a year, worst drop -36%; 3x 21.8%, worst drop -39%; SPY 14.6%, -34%. About 20 windows a year.
+Simulated back to 1993, which includes 2000-02 and 2008, worst drops were about -57% (2x) and -67% (3x).
+- 3 months (2027-03-23): process check only. Every red Monday was switched and switched back, and no missed data.
+- 12 months (2027-12-23, about 20 windows): stop the 2x account if it trails SPY by more than 8%, the 3x account if it trails by more than 14%. In the backtest's own results that happens only about 5% of the time.
+- 60 windows (about 3 years): stop either account if it is behind SPY at all. A real edge would fail this about 1 time in 4, and no edge would fail about half the time, so passing is still not proof.
+- "Trails" means the account balance divided by the SPY-only balance, minus 1. Do not stop early because of a market-wide drop that SPY shares.
+- Both accounts trade the same signals. If both do well, that is one result, not two.
+
 ## Rules for all accounts
 1. No rule changes during a test. A change starts a new challenger account, and the original keeps running.
 2. About 275 variations have been tested so far across all research. Treat any standout result as probably luck until it repeats forward.

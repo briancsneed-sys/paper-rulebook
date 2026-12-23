@@ -17,6 +17,8 @@ jobs:
       - run: python crypto_paper.py
       - run: python rebalance_paper.py
         continue-on-error: true
+      - run: python monday_paper.py
+        continue-on-error: true
       - name: save results
         run: |
           git config user.name "paper-bot"
