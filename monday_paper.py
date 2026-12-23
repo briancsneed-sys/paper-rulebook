@@ -75,6 +75,10 @@ def live():
     append("monday_trades.csv",log); append("monday_equity.csv",eq); json.dump(st,open(sp,"w"),indent=1)
     he=pd.read_csv(os.path.join(D,"monday_equity.csv")); pc=lambda x:f"{(x/CASH0-1)*100:+.1f}%"
     dd=lambda c:f"{(he[c]/he[c].cummax()-1).min()*100:.1f}%"
+    hd=he.tail(60); rel=lambda c:[round((x/CASH0-1)*100,2) for x in hd[c]]      # feed for the phone widget
+    wj={"date":st["last"],"spy_pct":round((st["spy"]/CASH0-1)*100,2),"accounts":[{"k":k,"fund":f,"holding":f if st["acct"][k]["in_fund"] else "SPY",
+        "pct":round((st["acct"][k]["equity"]/CASH0-1)*100,2),"equity":round(st["acct"][k]["equity"],2),"hist":rel(k)} for k,f in FUND.items()],"shist":rel("SPY")}
+    json.dump(wj,open(os.path.join(D,"monday_widget.json"),"w"))
     L=[f"# Paper red-Monday accounts - {st['last']}","",f"Each started with $10,000 on {st['start']}. Windows completed: {st['acct']['2x']['windows']}","",
        "| Account | Balance | Return | Worst drop | Holding now |","|---|---|---|---|---|"]
     for k,f in FUND.items():
