@@ -1,12 +1,12 @@
-# Paper rebalancing account (80% QQQ / 20% BTC) - 2026-12-21
+# Paper rebalancing account (80% QQQ / 20% BTC) - 2026-12-22
 
-Paper equity $10,686 (+6.9%) vs QQQ alone (+8.2%) vs 80/20 never rebalanced (+6.9%, before costs) since 2026-12-15
+Paper equity $10,709 (+7.1%) vs QQQ alone (+6.8%) vs 80/20 never rebalanced (+7.1%, before costs) since 2026-12-15
 
-Worst drop from peak so far: -0.3% | Rebalances so far: 0 | BTC share now: 19.0% (target 20%, rebalance outside 15-25%)
+Worst drop from peak so far: -0.3% | Rebalances so far: 0 | BTC share now: 20.2% (target 20%, rebalance outside 15-25%)
 
 ## Positions
-- QQQ: $8,653
-- BTC-USD: $2,033
+- QQQ: $8,541
+- BTC-USD: $2,168
 - cash: $-0
 
 Trades today: none
