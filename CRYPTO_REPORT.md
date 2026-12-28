@@ -1,6 +1,6 @@
-# Paper crypto trend account - 2026-12-25
+# Paper crypto trend account - 2026-12-26
 
-Paper equity $10,000 (+0.0%) vs 50/50 BTC+ETH buy-and-hold (+11.9%) since 2026-12-14
+Paper equity $10,000 (+0.0%) vs 50/50 BTC+ETH buy-and-hold (+11.0%) since 2026-12-14
 
 ## Positions
 - BTC-USD: target weight 0% of account, holding $0
